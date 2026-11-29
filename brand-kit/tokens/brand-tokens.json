@@ -1,0 +1,84 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "brand": {
+    "name": "EMERG",
+    "tagline": "Unfold Possibilities"
+  },
+  "color": {
+    "palette": {
+      "deep-aubergine": {
+        "value": "#3D2C2E",
+        "rgb": "61, 44, 46",
+        "role": "Primary Ink / e Vessel / Dark Card"
+      },
+      "soft-lilac": {
+        "value": "#D1CCDC",
+        "rgb": "209, 204, 220",
+        "role": "Crescent Halo / Possibility Aura"
+      },
+      "burnt-terracotta": {
+        "value": "#BC4E30",
+        "rgb": "188, 78, 48",
+        "role": "Diagonal Spark / Primary Action CTA"
+      },
+      "deep-rust": {
+        "value": "#9E3E24",
+        "rgb": "158, 62, 36",
+        "role": "Spark Root Gradient / CTA Hover"
+      },
+      "warm-slate": {
+        "value": "#886F68",
+        "rgb": "136, 111, 104",
+        "role": "Tagline Voice / Muted Copy"
+      },
+      "deep-slate": {
+        "value": "#614C46",
+        "rgb": "97, 76, 70",
+        "role": "High-Contrast Secondary Text / Labels"
+      },
+      "warm-alabaster": {
+        "value": "#FAF8F6",
+        "rgb": "250, 248, 246",
+        "role": "Primary Light Canvas / Dark-Mode Mark Ink"
+      },
+      "espresso-black": {
+        "value": "#1D1516",
+        "rgb": "29, 21, 22",
+        "role": "Wordmark Anchor / Primary Dark Canvas"
+      },
+      "soft-stone": {
+        "value": "#E6E1DE",
+        "rgb": "230, 225, 222",
+        "role": "Secondary Surface / Borders / Dark-Mode Tagline"
+      }
+    },
+    "semantic": {
+      "light": {
+        "bg-canvas": "#FAF8F6",
+        "bg-surface": "#E6E1DE",
+        "text-primary": "#1D1516",
+        "text-secondary": "#614C46",
+        "text-muted": "#886F68",
+        "brand-ink": "#3D2C2E",
+        "accent-primary": "#BC4E30",
+        "accent-hover": "#9E3E24",
+        "accent-aura": "#D1CCDC"
+      },
+      "dark": {
+        "bg-canvas": "#1D1516",
+        "bg-surface": "#3D2C2E",
+        "text-primary": "#FAF8F6",
+        "text-secondary": "#E6E1DE",
+        "text-muted": "#886F68",
+        "accent-primary": "#BC4E30",
+        "accent-hover": "#9E3E24",
+        "accent-aura": "#D1CCDC"
+      }
+    }
+  },
+  "typography": {
+    "display": "Montserrat, sans-serif",
+    "body": "Inter, sans-serif",
+    "mono": "JetBrains Mono, monospace"
+  }
+}

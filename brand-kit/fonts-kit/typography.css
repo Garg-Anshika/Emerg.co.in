@@ -1,0 +1,101 @@
+/* ==========================================================================
+   EMERG Official Typography & 9-Color Brand System Stylesheet
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Brand Typography Tokens */
+  --font-emerg-display: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-emerg-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-emerg-mono: 'JetBrains Mono', monospace;
+
+  /* Official 9-Color Brand Palette */
+  --color-emerg-aubergine: #3D2C2E;
+  --color-emerg-lilac: #D1CCDC;
+  --color-emerg-terracotta: #BC4E30;
+  --color-emerg-rust: #9E3E24;
+  --color-emerg-warm-slate: #886F68;
+  --color-emerg-deep-slate: #614C46;
+  --color-emerg-alabaster: #FAF8F6;
+  --color-emerg-espresso: #1D1516;
+  --color-emerg-stone: #E6E1DE;
+
+  /* Legacy Alias Tokens */
+  --color-emerg-dark: #3D2C2E;
+  --color-emerg-slate: #886F68;
+  --color-emerg-white: #FAF8F6;
+
+  /* Semantic Light Tokens (Default Editorial Mode) */
+  --emerg-bg: var(--color-emerg-alabaster);
+  --emerg-surface: var(--color-emerg-stone);
+  --emerg-ink: var(--color-emerg-espresso);
+  --emerg-ink-brand: var(--color-emerg-aubergine);
+  --emerg-text-secondary: var(--color-emerg-deep-slate);
+  --emerg-text-muted: var(--color-emerg-warm-slate);
+  --emerg-accent: var(--color-emerg-terracotta);
+  --emerg-accent-hover: var(--color-emerg-rust);
+  --emerg-aura: var(--color-emerg-lilac);
+
+  /* Letter Spacing */
+  --tracking-wordmark: 0.16em;
+  --tracking-tight: -0.02em;
+  --tracking-wide: 0.04em;
+}
+
+[data-theme="dark"] {
+  --emerg-bg: var(--color-emerg-espresso);
+  --emerg-surface: var(--color-emerg-aubergine);
+  --emerg-ink: var(--color-emerg-alabaster);
+  --emerg-ink-brand: var(--color-emerg-alabaster);
+  --emerg-text-secondary: var(--color-emerg-stone);
+  --emerg-text-muted: var(--color-emerg-warm-slate);
+  --emerg-accent: var(--color-emerg-terracotta);
+  --emerg-accent-hover: var(--color-emerg-rust);
+  --emerg-aura: var(--color-emerg-lilac);
+}
+
+/* Global Type Styles */
+body {
+  font-family: var(--font-emerg-body);
+  color: var(--emerg-ink);
+  background-color: var(--emerg-bg);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-emerg-display);
+  color: var(--emerg-ink-brand);
+  line-height: 1.2;
+}
+
+/* Wordmark & Tagline Classes */
+.emerg-wordmark {
+  font-family: var(--font-emerg-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wordmark);
+  color: var(--emerg-ink);
+}
+
+.emerg-tagline {
+  font-family: var(--font-emerg-body);
+  font-weight: 500;
+  color: var(--emerg-text-muted);
+  letter-spacing: var(--tracking-wide);
+}
+
+/* Primary CTA Utility */
+.emerg-btn-spark {
+  background: linear-gradient(135deg, var(--color-emerg-rust), var(--color-emerg-terracotta));
+  color: var(--color-emerg-alabaster);
+  font-family: var(--font-emerg-body);
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+.emerg-btn-spark:hover {
+  background: var(--color-emerg-rust);
+}

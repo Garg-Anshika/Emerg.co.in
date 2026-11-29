@@ -1,0 +1,16 @@
+/* EMERG Official Tailwind CSS v4 @theme Tokens */
+@theme {
+  --color-emerg-aubergine: #3D2C2E;
+  --color-emerg-lilac: #D1CCDC;
+  --color-emerg-terracotta: #BC4E30;
+  --color-emerg-rust: #9E3E24;
+  --color-emerg-warm-slate: #886F68;
+  --color-emerg-deep-slate: #614C46;
+  --color-emerg-alabaster: #FAF8F6;
+  --color-emerg-espresso: #1D1516;
+  --color-emerg-stone: #E6E1DE;
+
+  --font-display: 'Montserrat', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
