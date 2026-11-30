@@ -437,18 +437,37 @@ contactForm.addEventListener('submit', async (e) => {
       signal: controller.signal,
     });
 
-    const result = await response.json().catch(() => ({}));
+    let isSuccess = response.ok;
+    let errorMessage = '';
 
-    if (response.ok && (result.success === 'true' || result.success === true)) {
+    try {
+      const text = await response.text();
+      let result = null;
+      try {
+        result = JSON.parse(text);
+      } catch (_) {}
+
+      if (result) {
+        if (result.success === 'false' || result.success === false) {
+          isSuccess = false;
+          errorMessage = result.message || 'Form submission failed';
+        } else if (result.success === 'true' || result.success === true || response.ok) {
+          isSuccess = true;
+        }
+      }
+    } catch (_) {}
+
+    if (isSuccess) {
       contactForm.style.display = 'none';
+      if (formError) formError.style.display = 'none';
       formSuccess.removeAttribute('hidden');
       formSuccess.classList.add('visible');
       formSuccess.focus();
     } else {
-      throw new Error(result.message || 'Form submission failed');
+      throw new Error(errorMessage || 'Form submission failed');
     }
   } catch (err) {
-    if (err && err.name === 'AbortError') err = new Error('Form submission failed');
+    if (err && err.name === 'AbortError') err = new Error('Form submission timed out');
     console.error('FormSubmit error:', err);
     if (formError) {
       const alertIcon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>';
@@ -458,7 +477,7 @@ contactForm.addEventListener('submit', async (e) => {
       } else if (window.location.protocol === 'file:') {
         formError.innerHTML = `${alertIcon}<span>Note: Form submissions require opening the site through a web server rather than directly as a local file (file://).</span>`;
       } else {
-        formError.innerHTML = `${alertIcon}<span>Something went wrong. Please try again or email us directly at <a href="mailto:hello@emerg.co.in" style="color:inherit;font-weight:600;text-decoration:underline;">hello@emerg.co.in</a></span>`;
+        formError.innerHTML = `${alertIcon}<span>Something went wrong. Please try again or email us directly at <a href="mailto:emergunfold@gmail.com" style="color:inherit;font-weight:600;text-decoration:underline;">emergunfold@gmail.com</a></span>`;
       }
     }
     submitBtn.textContent   = originalBtnText;
