@@ -427,7 +427,7 @@ contactForm.addEventListener('submit', async (e) => {
   const timeoutId = setTimeout(() => controller.abort(), 15000);
 
   try {
-    const response = await fetch('https://formsubmit.co/ajax/hello@emerg.co.in', {
+    const response = await fetch('https://formsubmit.co/ajax/emergeunfold@gmail.com', {
       method:  'POST',
       headers: {
         'Content-Type': 'application/json',
